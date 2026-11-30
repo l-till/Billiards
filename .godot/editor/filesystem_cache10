@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795748921
+::res://::1796081162
 ::res://assets/::1795568946
 bar_green.png::CompressedTexture2D::550741953648363217::1795026310::1795026310::1::::<><><>0<>0<>85fc77dea57d7b1feeda25665add2e66<>res://.godot/imported/bar_green.png-e91fcb270800901fbeeba65129739600.ctex::
 bar_red.png::CompressedTexture2D::4748895866524201077::1795026310::1795026310::1::::<><><>0<>0<>6e7f1e2747b1473957dbc8ccdd6fa612<>res://.godot/imported/bar_red.png-24988c64d2fd7bcc5cc2b409c086269e.ctex::
@@ -11,8 +11,8 @@ Xolonium-Regular.ttf::FontFile::3638936039562821732::1795026310::1795026310::1::
 hole.gd::GDScript::5264568921038049734::1795568946::0::1::::<>Node3D<><>0<>0<><>::
 hole.tscn::PackedScene::223537906035777185::1795575981::0::1::::<><><>0<>0<><>::uid://chagxfgx35sha::::res://assets/Holes/hole.gd<>uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://bvapa8qhhdlos::::res://main/arrow.tscn<>uid://b0jj6c2rcjhjb::::res://main/ui.tscn<>uid://beu6w8cahf6pf::::res://main/camera_gimbal.tscn
 hole_01.tscn::PackedScene::4902050470451018451::1795568946::0::1::::<><><>0<>0<><>::uid://dgjvv8aqdtlh::::res://Holes/hole.tscn<>uid://dqxulu0c8tssv::::res://Holes/hole_02.tscn
-::res://balls/::1795748390
-ball.gd::GDScript::8128106378751982521::1795748390::0::1::::<>RigidBody3D<><>0<>0<><>::
+::res://balls/::1795749544
+ball.gd::GDScript::8128106378751982521::1795749544::0::1::::<>RigidBody3D<><>0<>0<><>::
 ball.tscn::PackedScene::8474138796742991117::1795747098::0::1::::<><><>0<>0<><>::uid://dn2kyvs2kh5eb::::res://balls/ball.gd
 ball_01.tscn::PackedScene::3966044836817141935::1795575981::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://b1w7428towt4e::::res://balls/ball_assets/ball_glb/1ball.glb
 ball_02.tscn::PackedScene::2870290550020878654::1795575981::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://csbj8qy5svdey::::res://balls/ball_assets/ball_glb/2ball.glb

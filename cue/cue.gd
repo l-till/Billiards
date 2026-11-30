@@ -3,12 +3,12 @@ extends RigidBody3D
 
 enum State { AIMING, STRIKING, WAITING }
 
-@export var turn_speed := 1.0         # rad/s, arrow keys
-@export var fine_turn_speed := 0.25   # rad/s, A and D for fine aim
-@export var max_strike_speed := 6.0   # m/s at full charge
-@export var charge_time := 1.5        # seconds to full power
-@export var rest_gap := 0.03          # gap between tip and ball at rest
-@export var max_pullback := 0.3       # how far the cue draws back at full charge
+@export var turn_speed := 1.0
+@export var fine_turn_speed := 0.25
+@export var max_strike_speed := 6.0
+@export var charge_time := 2.5
+@export var rest_gap := 0.02
+@export var max_pullback := 0.3
 @export var ball_radius := 0.028575
 
 var state := State.AIMING
