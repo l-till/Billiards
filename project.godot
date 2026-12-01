@@ -24,6 +24,10 @@ window/stretch/mode="canvas_items"
 
 import/blender/enabled=false
 
+[global_group]
+
+eight_ball=""
+
 [input]
 
 cue_forward={

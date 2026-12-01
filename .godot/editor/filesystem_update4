@@ -1,5 +1,2 @@
-res://balls/ball.tscn
 res://main/main.gd
-res://table/table.tscn
-res://cue/cue.tscn
-res://cue/cue.gd
+res://balls/ball_08.tscn
