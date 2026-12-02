@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796093161
+::res://::1796167044
 ::res://assets/::1795568946
 bar_green.png::CompressedTexture2D::550741953648363217::1795026310::1795026310::1::::<><><>0<>0<>85fc77dea57d7b1feeda25665add2e66<>res://.godot/imported/bar_green.png-e91fcb270800901fbeeba65129739600.ctex::
 bar_red.png::CompressedTexture2D::4748895866524201077::1795026310::1795026310::1::::<><><>0<>0<>6e7f1e2747b1473957dbc8ccdd6fa612<>res://.godot/imported/bar_red.png-24988c64d2fd7bcc5cc2b409c086269e.ctex::
@@ -11,7 +11,7 @@ Xolonium-Regular.ttf::FontFile::3638936039562821732::1795026310::1795026310::1::
 hole.gd::GDScript::5264568921038049734::1795568946::0::1::::<>Node3D<><>0<>0<><>::
 hole.tscn::PackedScene::223537906035777185::1795575981::0::1::::<><><>0<>0<><>::uid://chagxfgx35sha::::res://assets/Holes/hole.gd<>uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://bvapa8qhhdlos::::res://main/arrow.tscn<>uid://b0jj6c2rcjhjb::::res://main/ui.tscn<>uid://beu6w8cahf6pf::::res://main/camera_gimbal.tscn
 hole_01.tscn::PackedScene::4902050470451018451::1795568946::0::1::::<><><>0<>0<><>::uid://dgjvv8aqdtlh::::res://Holes/hole.tscn<>uid://dqxulu0c8tssv::::res://Holes/hole_02.tscn
-::res://balls/::1796082648
+::res://balls/::1796094737
 ball.gd::GDScript::8128106378751982521::1795749544::0::1::::<>RigidBody3D<><>0<>0<><>::
 ball.tscn::PackedScene::8474138796742991117::1796082648::0::1::::<><><>0<>0<><>::uid://dn2kyvs2kh5eb::::res://balls/ball.gd
 ball_01.tscn::PackedScene::3966044836817141935::1795575981::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://b1w7428towt4e::::res://balls/ball_assets/ball_glb/1ball.glb
@@ -21,7 +21,7 @@ ball_04.tscn::PackedScene::804872031215622106::1795575981::0::1::::<><><>0<>0<><
 ball_05.tscn::PackedScene::3883393905566450142::1795576006::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://tjfufjgshlaa::::res://balls/ball_assets/ball_glb/5ball.glb
 ball_06.tscn::PackedScene::4527567426463863398::1795576023::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://cj46egq54beew::::res://balls/ball_assets/ball_glb/6ball.glb
 ball_07.tscn::PackedScene::7468283914029668061::1795576039::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://wtnxpymb40q5::::res://balls/ball_assets/ball_glb/7ball.glb
-ball_08.tscn::PackedScene::7821476209656986358::1795576089::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://c5ohwpbf45tbf::::res://balls/ball_assets/ball_glb/8ball.glb
+ball_08.tscn::PackedScene::7821476209656986358::1796094737::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://c5ohwpbf45tbf::::res://balls/ball_assets/ball_glb/8ball.glb
 ball_09.tscn::PackedScene::4671889971351979523::1795576105::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://bwknfpjpreeej::::res://balls/ball_assets/ball_glb/9ball.glb
 ball_10.tscn::PackedScene::2228567334542012299::1795576124::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://d15od4fougk4h::::res://balls/ball_assets/ball_glb/10ball.glb
 ball_11.tscn::PackedScene::7393404627359055125::1795576178::0::1::::<><><>0<>0<><>::uid://dsy63fbueyr5n::::res://balls/ball.tscn<>uid://bmymhv0dgffls::::res://balls/ball_assets/ball_glb/11ball.glb
@@ -53,20 +53,20 @@ cue_ball.glb::PackedScene::4844855377879500920::1795568946::1795568946::1::::<><
 cue.gd::GDScript::6211759786275139061::1796082570::0::1::::<>RigidBody3D<><>0<>0<><>::
 cue.glb::PackedScene::5091590463687469486::1795568946::1795664832::1::::<><><>0<>0<>f82862e495ef939567777459f35809fe<>res://.godot/imported/cue.glb-4699c43e96f38aa5a3c993f67422ff06.scn::
 cue.tscn::PackedScene::6594925645156921198::1796082093::0::1::::<><><>0<>0<><>::uid://cura1nhbd3pu8::::res://cue/cue.gd<>uid://cesn0shefdata::::res://cue/cue.glb
-::res://main/::1796081931
+::res://main/::1796167028
 arrow.tscn::PackedScene::3861298913298236930::1795026310::0::1::::<><><>0<>0<><>::
 camera_gimbal.gd::GDScript::6028437680327092046::1795026310::0::1::::<>Node3D<><>0<>0<><>::
 camera_gimbal.tscn::PackedScene::2710386863937845015::1795568985::0::1::::<><><>0<>0<><>::uid://cr5hqt6v0oi7o::::res://main/camera_gimbal.gd
-main.gd::GDScript::8046416385953278707::1796081931::0::1::::<>Node3D<><>0<>0<><>::
+main.gd::GDScript::8046416385953278707::1796167028::0::1::::<>Node3D<><>0<>0<><>::
 main.tscn::PackedScene::8184876029742155014::1795748390::0::1::::<><><>0<>0<><>::uid://dmv0kjo3k4lfv::::res://main/main.gd<>uid://c2bk5muvhew2w::::res://table/table.tscn<>uid://bwrggc7bq1djb::::res://balls/ball_01.tscn<>uid://c07vpx5mff8he::::res://cue/cue.tscn<>uid://bg5njbra6f4he::::res://balls/ball_02.tscn<>uid://hve3g2e3a2o2::::res://balls/ball_03.tscn<>uid://lp5eihun6vdy::::res://balls/ball_04.tscn<>uid://bvle6vmxsu3rm::::res://balls/ball_05.tscn<>uid://b5rgmym2b4yi5::::res://balls/ball_06.tscn<>uid://denxsr7ddnstx::::res://balls/ball_07.tscn<>uid://djo1tnou7d11c::::res://balls/ball_08.tscn<>uid://b7tdl0d7xpx1l::::res://balls/ball_09.tscn<>uid://60sgch6hcwpv::::res://balls/ball_10.tscn<>uid://ddloj85jcvqdh::::res://balls/ball_11.tscn<>uid://c4dvxauofb6nh::::res://balls/ball_12.tscn<>uid://d2o0acj2h21qt::::res://balls/ball_13.tscn<>uid://ck2vvhsor518m::::res://balls/ball_14.tscn<>uid://dfnqv36pws2wm::::res://balls/ball_15.tscn<>uid://e3tjnn4nvska::::res://balls/cue_ball.tscn
 ui.gd::GDScript::8994610255648364933::1795026310::0::1::::<>CanvasLayer<><>0<>0<><>::
 ui.tscn::PackedScene::4160323134508255127::1795568985::0::1::::<><><>0<>0<><>::uid://br3y0legub141::::res://assets/Xolonium-Regular.ttf<>uid://d1fb6f2gfiu2p::::res://main/ui.gd<>uid://h31v0jnfe85b::::res://assets/bar_green.png
+::res://menu/::1796167044
+title.gd::GDScript::5977809477343169416::1795745152::0::1::::<>Control<><>0<>0<><>::
+title.tscn::PackedScene::2422683649649374608::1796167044::0::1::::<><><>0<>0<><>::uid://crfxwb6n3frlg::::res://menu/title.gd<>uid://b2xoj50dmlcbo::::res://menu/menu_assets/pool table.png
+::res://menu/menu_assets/::1796167028
+pool table.png::CompressedTexture2D::4329867874780616560::1795744316::1796167044::1::::<><><>0<>0<>d345c3702348791f87eb11ad9c8d1809<>res://.godot/imported/pool table.png-e05278068436fa001b46c289853f4278.ctex::
 ::res://table/::1796082005
 table.gd::GDScript::5972003584836023229::1795666414::0::1::::<>RigidBody3D<><>0<>0<><>::
 table.glb::PackedScene::2529313414067903417::1795568946::1795568946::1::::<><><>0<>0<>83dd72a071e68ea00b415c489d260d4a<>res://.godot/imported/table.glb-2dee580fe1d0aa4e0f089cbd19735773.scn::
 table.tscn::PackedScene::6670665929251919668::1796082005::0::1::::<><><>0<>0<><>::uid://crc5a5wn1oaef::::res://table/table.gd<>uid://bcbhomjyfb2fl::::res://table/table.glb
-::res://title/::1795745152
-title.gd::GDScript::5977809477343169416::1795745152::0::1::::<>Control<><>0<>0<><>::
-title.tscn::PackedScene::2422683649649374608::1795744701::0::1::::<><><>0<>0<><>::uid://crfxwb6n3frlg::::res://title/title.gd<>uid://b2xoj50dmlcbo::::res://title/title_assets/pool table.png
-::res://title/title_assets/::1795744331
-pool table.png::CompressedTexture2D::4329867874780616560::1795744316::1795744331::1::::<><><>0<>0<>e5591a8aca9038de28f8972f37b53558<>res://.godot/imported/pool table.png-07ff4086ecd2770085224518b806cdfd.ctex::

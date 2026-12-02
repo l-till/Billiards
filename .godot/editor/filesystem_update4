@@ -1,2 +1,11 @@
+res://title/title.tscn
 res://main/main.gd
-res://balls/ball_08.tscn
+res://menu/title.tscn
+res://menu/win.tscn
+res://menu/game_over.tscn
+res://cue/cue.tscn
+res://menu/game_over.gd
+res://menu/win.gd
+res://menu/controls.tscn
+res://menu/title.gd
+res://menu/controls.gd

@@ -1,4 +1,4 @@
-# title.gd
+# game_over.gd
 extends Control
 
 func _ready() -> void:

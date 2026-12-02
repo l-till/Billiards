@@ -88,11 +88,13 @@ func _check_eight_ball() -> void:
 
 func _win_game() -> void:
 	game_state = GameState.WON
+	get_tree().change_scene_to_file("res://menu/win.tscn")
 	print("YOU WIN! You pocketed the 8-ball last!")
 
 
 func _lose_game() -> void:
 	game_state = GameState.LOST
+	get_tree().change_scene_to_file("res://menu/game_over.tscn")
 	print("GAME OVER! You pocketed the 8-ball too early!")
 
 #

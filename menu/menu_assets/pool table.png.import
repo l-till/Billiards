@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2xoj50dmlcbo"
-path="res://.godot/imported/pool table.png-07ff4086ecd2770085224518b806cdfd.ctex"
+path="res://.godot/imported/pool table.png-e05278068436fa001b46c289853f4278.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://title/title_assets/pool table.png"
-dest_files=["res://.godot/imported/pool table.png-07ff4086ecd2770085224518b806cdfd.ctex"]
+source_file="res://menu/menu_assets/pool table.png"
+dest_files=["res://.godot/imported/pool table.png-e05278068436fa001b46c289853f4278.ctex"]
 
 [params]
 
